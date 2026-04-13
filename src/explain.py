@@ -1,5 +1,5 @@
 """
-SHAP Explainability - Section 7.4 of paper
+SHAP Explainability 
 Global and local interpretability using SHapley Additive exPlanations
 """
 

@@ -1,5 +1,5 @@
 """
-Model Training - Section 7 of paper
+Model Training
 Adam lr=0.001, Binary Cross-Entropy, batch=20, epochs=100, val_split=20%
 """
 
@@ -103,7 +103,6 @@ def train():
     np.save(os.path.join(MODELS_DIR, 'scaler_scale.npy'), scaler.scale_)
     print(f"\nModel saved -> models/breast_cancer_model.pt")
 
-    # Generate all paper figures
     os.makedirs(RESULTS_DIR, exist_ok=True)
     print("\nGenerating paper figures...")
 

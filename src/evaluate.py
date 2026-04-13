@@ -1,5 +1,5 @@
 """
-Model Evaluation - Section 8.1 of paper
+Model Evaluation
 Accuracy, Precision, Recall, Confusion Matrix, ROC Curve
 """
 

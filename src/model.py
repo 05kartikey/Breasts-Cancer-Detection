@@ -1,5 +1,5 @@
 """
-Deep Neural Network - Section 6 of paper
+Deep Neural Network
 3 hidden layers, 128 neurons each, ReLU + Dropout(0.2), Sigmoid output
 """
 
